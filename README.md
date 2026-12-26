@@ -13,32 +13,23 @@ I build Business Intelligence dashboards, Python data pipelines and automated re
 ### Business Intelligence & Analytics
 <img src="assets/pbi-dark.svg" alt="Power BI" title="Power BI" width="50" height="50" /> <img src="assets/tableau-dark.svg" alt="Tableau" title="Tableau" width="50" height="50" /> <img src="assets/excel-dark.svg" alt="Microsoft Excel" title="Microsoft Excel" width="50" height="50" /> <img src="assets/dax.svg" alt="DAX" title="DAX" width="50" height="50" />
 
-Power BI · Tableau · Excel · DAX
-
 ### Programming & Data Engineering
-<img src="assets/python-dark.svg" alt="Python" title="Python" width="50" height="50" /> <img src="assets/sql.svg" alt="SQL" title="SQL" width="50" height="50" /> <img src="assets/duckdb.svg" alt="DuckDB" title="DuckDB" width="50" height="50" /> <img src="assets/snowflake-dark.svg" alt="Snowflake" title="Snowflake" width="50" height="50" /> <img src="assets/dbeaver-dark.svg" alt="DBeaver" title="DBeaver" width="50" height="50" />
-
-Python · SQL · DuckDB · Snowflake · DBeaver
+<img src="assets/python-dark.svg" alt="Python" title="Python" width="50" height="50" /> <img src="assets/sql.svg" alt="SQL" title="SQL" width="50" height="50" /> <img src="assets/duckdb.svg" alt="DuckDB" title="DuckDB" width="50" height="50" /> <img src="assets/snowflake-dark.svg" alt="Snowflake" title="Snowflake" width="50" height="50" /> <img src="assets/dbeaver-dark.svg" alt="DBeaver" title="DBeaver" width="50" height="50" /> <img src="assets/fabric-dark.svg" alt="Microsoft Fabric" title="Microsoft Fabric" width="50" height="50" /> <img src="assets/sqlserver-dark.svg" alt="SQL Server Management Studio (SSMS)" title="SQL Server Management Studio (SSMS)" width="50" height="50" />
 
 ### Web Development
 <img src="assets/html.svg" alt="HTML" title="HTML" width="50" height="50" /> <img src="assets/css.svg" alt="CSS" title="CSS" width="50" height="50" /> <img src="assets/javascript.svg" alt="JavaScript" title="JavaScript" width="50" height="50" />
 
-HTML · CSS · JavaScript
-
 ### Development Tools
 <img src="assets/github-dark.svg" alt="GitHub" title="GitHub" width="50" height="50" /> <img src="assets/vscode-dark.svg" alt="Visual Studio Code" title="Visual Studio Code" width="50" height="50" />
-
-GitHub · Visual Studio Code
 
 ### Design & Visualization
 <img src="assets/figma-dark.svg" alt="Figma" title="Figma" width="50" height="50" /> <img src="assets/blender-dark.svg" alt="Blender" title="Blender" width="50" height="50" />
 
-Figma · Blender
+### Enterprise & Workflow
+<img src="assets/powerautomate-dark.svg" alt="Power Automate" title="Power Automate" width="50" height="50" /> <img src="assets/sharepoint-dark.svg" alt="SharePoint" title="SharePoint" width="50" height="50" /> <img src="assets/smartsheet.svg" alt="Smartsheet" title="Smartsheet" width="50" height="50" /> <img src="assets/sap-gui.svg" alt="SAP GUI" title="SAP GUI" width="50" height="50" />
 
-### Automation, Project & Knowledge Management
-<img src="assets/powerautomate-dark.svg" alt="Power Automate" title="Power Automate" width="50" height="50" /> <img src="assets/sharepoint-dark.svg" alt="SharePoint" title="SharePoint" width="50" height="50" /> <img src="assets/atlassian.svg" alt="Atlassian" title="Atlassian" width="50" height="50" /> <img src="assets/jira-dark.svg" alt="Jira" title="Jira" width="50" height="50" /> <img src="assets/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="50" height="50" />
-
-Power Automate · SharePoint · Atlassian · Jira · Obsidian · Smartsheet
+### Collaboration & Knowledge Management
+<img src="assets/atlassian.svg" alt="Atlassian" title="Atlassian" width="50" height="50" /> <img src="assets/jira-dark.svg" alt="Jira" title="Jira" width="50" height="50" /> <img src="assets/confluence-dark.svg" alt="Confluence" title="Confluence" width="50" height="50" /> <img src="assets/teams-dark.svg" alt="Microsoft Teams" title="Microsoft Teams" width="50" height="50" /> <img src="assets/slack-dark.svg" alt="Slack" title="Slack" width="50" height="50" /> <img src="assets/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="50" height="50" />
 
 ---
 
