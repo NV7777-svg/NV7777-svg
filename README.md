@@ -39,7 +39,7 @@ I build Business Intelligence dashboards, Python data pipelines and automated re
 | :-- | :-- |
 | [Netflix Content Strategy Studio](https://github.com/NV7777-svg/Netflix) | Business intelligence, SQL, DAX and investment analysis |
 | [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) | Retail sales and inventory analytics |
-| [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) | Motion design research and reusable Power BI visual effects |
-| [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) | Interactive timeline, Python application and code generation |
+| [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) · [Live demo](https://nv7777-svg.github.io/ugoki-labs/) | Motion design research and reusable Power BI visual effects |
+| [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) · [Live app](https://power-bi-motion-lab-nqzwh3smuddu5cpqiahdye.streamlit.app/) | Interactive timeline, Python application and code generation |
 
 <sub>Icons from <a href="https://github.com/LelouchFR/skill-icons">Go Skill Icons</a> (<a href="assets/GO-SKILL-ICONS-LICENSE.txt">license</a>) and <a href="https://github.com/simple-icons/simple-icons">Simple Icons</a>. Product names and marks belong to their respective owners.</sub>
