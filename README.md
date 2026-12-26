@@ -1,16 +1,54 @@
-## Hi there 👋
+# Vince Nguyen
 
-<!--
-**NV7777-svg/NV7777-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Analyst · Data Analytics · Business Intelligence**
 
-Here are some ideas to get you started:
+I build Business Intelligence dashboards, Python data pipelines and automated reporting, drawing on my experience in operations leadership at Walt Disney World and five years in the U.S. Army as a Project Coordinator.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://vincefolio.com) · [LinkedIn](https://www.linkedin.com/in/vincevvn/) · [UGOKI Labs](https://nv7777-svg.github.io/ugoki-labs/)
+
+---
+
+## Technical skills
+
+### Business Intelligence & Analytics
+<img src="assets/pbi-dark.svg" alt="Power BI" title="Power BI" width="50" height="50" /> <img src="assets/tableau-dark.svg" alt="Tableau" title="Tableau" width="50" height="50" /> <img src="assets/excel-dark.svg" alt="Microsoft Excel" title="Microsoft Excel" width="50" height="50" /> <img src="assets/dax.svg" alt="DAX" title="DAX" width="50" height="50" />
+
+Power BI · Tableau · Excel · DAX
+
+### Programming & Data Engineering
+<img src="assets/python-dark.svg" alt="Python" title="Python" width="50" height="50" /> <img src="assets/sql.svg" alt="SQL" title="SQL" width="50" height="50" /> <img src="assets/duckdb.svg" alt="DuckDB" title="DuckDB" width="50" height="50" />
+
+Python · SQL · DuckDB
+
+### Web Development
+<img src="assets/html.svg" alt="HTML" title="HTML" width="50" height="50" /> <img src="assets/css.svg" alt="CSS" title="CSS" width="50" height="50" /> <img src="assets/javascript.svg" alt="JavaScript" title="JavaScript" width="50" height="50" />
+
+HTML · CSS · JavaScript
+
+### Development Tools
+<img src="assets/github-dark.svg" alt="GitHub" title="GitHub" width="50" height="50" /> <img src="assets/vscode-dark.svg" alt="Visual Studio Code" title="Visual Studio Code" width="50" height="50" />
+
+GitHub · Visual Studio Code
+
+### Design & Visualization
+<img src="assets/figma-dark.svg" alt="Figma" title="Figma" width="50" height="50" /> <img src="assets/blender-dark.svg" alt="Blender" title="Blender" width="50" height="50" />
+
+Figma · Blender
+
+### Automation, Project & Knowledge Management
+<img src="assets/powerautomate-dark.svg" alt="Power Automate" title="Power Automate" width="50" height="50" /> <img src="assets/sharepoint-dark.svg" alt="SharePoint" title="SharePoint" width="50" height="50" /> <img src="assets/atlassian.svg" alt="Atlassian" title="Atlassian" width="50" height="50" /> <img src="assets/jira-dark.svg" alt="Jira" title="Jira" width="50" height="50" /> <img src="assets/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="50" height="50" />
+
+Power Automate · SharePoint · Atlassian · Jira · Obsidian · Smartsheet
+
+---
+
+## Selected projects
+
+| Project | Focus |
+| :-- | :-- |
+| [Netflix Content Strategy Studio](https://github.com/NV7777-svg/Netflix) | Business intelligence, SQL, DAX and investment analysis |
+| [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) | Retail sales and inventory analytics |
+| [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) | Motion design research and reusable Power BI visual effects |
+| [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) | Interactive timeline, Python application and code generation |
+
+<sub>Icons from <a href="https://github.com/LelouchFR/skill-icons">Go Skill Icons</a> (<a href="assets/GO-SKILL-ICONS-LICENSE.txt">license</a>) and <a href="https://github.com/simple-icons/simple-icons">Simple Icons</a>. Product names and marks belong to their respective owners.</sub>
