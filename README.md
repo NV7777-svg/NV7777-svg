@@ -2,7 +2,7 @@
 
 **Business Intelligence · Data Analytics · AI Engineering**
 
-I build Business Intelligence dashboards, Python data pipelines, and automated reporting. Current focus: AI engineering, cybersecurity, and robotics. Background includes operations leadership at Walt Disney World and five years in the U.S. Army as a Project Coordinator.
+I build Business Intelligence dashboards, Python data pipelines, and automated reporting, while building in AI engineering and learning Cybersecurity and Robotics. Background includes operations leadership at Walt Disney World and five years in the U.S. Army as a Project Coordinator.
 
 [Portfolio](https://vincefolio.com) · [LinkedIn](https://www.linkedin.com/in/vincevvn/) · [UGOKI Labs](https://nv7777-svg.github.io/ugoki-labs/)
 
