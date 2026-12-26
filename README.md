@@ -43,5 +43,3 @@ I build Business Intelligence dashboards, Python data pipelines, and automated r
 | [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) | Retail sales and inventory analytics |
 | [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) · [Live demo](https://nv7777-svg.github.io/ugoki-labs/) | Motion design research and reusable Power BI visual effects |
 | [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) · [Live demo](https://nv7777-svg.github.io/power-bi-motion-lab/) | Interactive timeline, Python application and code generation |
-
-<sub>Icons from <a href="https://github.com/LelouchFR/skill-icons">Go Skill Icons</a> (<a href="assets/GO-SKILL-ICONS-LICENSE.txt">license</a>) and <a href="https://github.com/simple-icons/simple-icons">Simple Icons</a>. Product names and marks belong to their respective owners.</sub>
