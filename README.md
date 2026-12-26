@@ -16,9 +16,9 @@ I build Business Intelligence dashboards, Python data pipelines and automated re
 Power BI · Tableau · Excel · DAX
 
 ### Programming & Data Engineering
-<img src="assets/python-dark.svg" alt="Python" title="Python" width="50" height="50" /> <img src="assets/sql.svg" alt="SQL" title="SQL" width="50" height="50" /> <img src="assets/duckdb.svg" alt="DuckDB" title="DuckDB" width="50" height="50" />
+<img src="assets/python-dark.svg" alt="Python" title="Python" width="50" height="50" /> <img src="assets/sql.svg" alt="SQL" title="SQL" width="50" height="50" /> <img src="assets/duckdb.svg" alt="DuckDB" title="DuckDB" width="50" height="50" /> <img src="assets/snowflake-dark.svg" alt="Snowflake" title="Snowflake" width="50" height="50" /> <img src="assets/dbeaver-dark.svg" alt="DBeaver" title="DBeaver" width="50" height="50" />
 
-Python · SQL · DuckDB
+Python · SQL · DuckDB · Snowflake · DBeaver
 
 ### Web Development
 <img src="assets/html.svg" alt="HTML" title="HTML" width="50" height="50" /> <img src="assets/css.svg" alt="CSS" title="CSS" width="50" height="50" /> <img src="assets/javascript.svg" alt="JavaScript" title="JavaScript" width="50" height="50" />
