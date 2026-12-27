@@ -2,9 +2,27 @@
 
 **Business Intelligence · Data Analytics**
 
-I build Business Intelligence dashboards, Python data pipelines, and automated reporting. I’m also studying cybersecurity and robotics. Background includes operations leadership at Walt Disney World and five years in the U.S. Army as a Project Coordinator.
+I build Power BI dashboards and Python data pipelines for park operations. At Walt Disney World, I oversee analytics for 2,500+ waste and recycling assets across six parks. I previously led a team of 160+ Cast Members.
 
 [Portfolio](https://vincefolio.com) · [LinkedIn](https://www.linkedin.com/in/vincevvn/) · [UGOKI Labs](https://nv7777-svg.github.io/ugoki-labs/)
+
+---
+
+## Selected projects
+
+| Project | Focus |
+| :-- | :-- |
+| [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) | Retail sales and inventory analytics |
+| [Netflix Content Strategy Studio](https://github.com/NV7777-svg/Netflix) | Business intelligence, SQL, DAX and investment analysis |
+| [OPTIMA](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/optima) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/optima/Demo.html) | Workforce scheduling, labor costs and shift coverage |
+| [FLOW](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/flow) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/flow/Demo.html) | Invoice routing and automation savings scenarios |
+| [MARGIN](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/margin) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/margin/Demo.html) | Customer retention and win-back campaign profitability |
+| [STOCKIQ](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/stockiq) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/stockiq/Demo.html) | Inventory replenishment, fill rates and working capital |
+| [RESOLVE](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/resolve) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/resolve/Demo.html) | Crew dispatch and route planning with synthetic requests |
+| [Waste Management Daily Ops Recap](https://github.com/NV7777-svg/Waste-Management-Daily-Ops-Recap) · [Live demo](https://nv7777-svg.github.io/Waste-Management-Daily-Ops-Recap/) | Power BI, DAX, and Power Automate daily operations brief with synthetic sample data |
+| [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) · [Live demo](https://nv7777-svg.github.io/ugoki-labs/) | Motion design research and reusable Power BI visual effects |
+| [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) · [Live demo](https://nv7777-svg.github.io/power-bi-motion-lab/) | Interactive timeline, Python application and code generation |
+| [Christmas Bouquet](https://github.com/NV7777-svg/Christmas-Bouquet) · [Live demo](https://nv7777-svg.github.io/Christmas-Bouquet/) | 3D ASCII gift-to-bouquet animation in Python and standalone HTML |
 
 ---
 
@@ -30,21 +48,3 @@ I build Business Intelligence dashboards, Python data pipelines, and automated r
 
 ### Collaboration & Knowledge Management
 <img src="assets/atlassian.svg" alt="Atlassian" title="Atlassian" width="50" height="50" /> <img src="assets/jira-dark.svg" alt="Jira" title="Jira" width="50" height="50" /> <img src="assets/confluence-dark.svg" alt="Confluence" title="Confluence" width="50" height="50" /> <img src="assets/teams-dark.svg" alt="Microsoft Teams" title="Microsoft Teams" width="50" height="50" /> <img src="assets/slack-dark.svg" alt="Slack" title="Slack" width="50" height="50" /> <img src="assets/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="50" height="50" />
-
----
-
-## Selected projects
-
-| Project | Focus |
-| :-- | :-- |
-| [Waste Management Daily Ops Recap](https://github.com/NV7777-svg/Waste-Management-Daily-Ops-Recap) · [Live demo](https://nv7777-svg.github.io/Waste-Management-Daily-Ops-Recap/) | Power BI, DAX, and Power Automate daily operations brief with synthetic sample data |
-| [Christmas Bouquet](https://github.com/NV7777-svg/Christmas-Bouquet) · [Live demo](https://nv7777-svg.github.io/Christmas-Bouquet/) | 3D ASCII gift-to-bouquet animation in Python and standalone HTML |
-| [Netflix Content Strategy Studio](https://github.com/NV7777-svg/Netflix) | Business intelligence, SQL, DAX and investment analysis |
-| [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) | Retail sales and inventory analytics |
-| [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) · [Live demo](https://nv7777-svg.github.io/ugoki-labs/) | Motion design research and reusable Power BI visual effects |
-| [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) · [Live demo](https://nv7777-svg.github.io/power-bi-motion-lab/) | Interactive timeline, Python application and code generation |
-| [FLOW](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/flow) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/flow/Demo.html) | Invoice routing and automation savings scenarios |
-| [OPTIMA](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/optima) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/optima/Demo.html) | Workforce scheduling, labor costs and shift coverage |
-| [MARGIN](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/margin) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/margin/Demo.html) | Customer retention and win-back campaign profitability |
-| [STOCKIQ](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/stockiq) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/stockiq/Demo.html) | Inventory replenishment, fill rates and working capital |
-| [RESOLVE](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/resolve) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/resolve/Demo.html) | Crew dispatch and route planning with synthetic requests |
