@@ -1,8 +1,8 @@
 # Vince Nguyen
 
-**Business Intelligence · Data Analytics**
+**Business Intelligence · Data Analytics · Process Automation**
 
-I build Power BI dashboards and Python data pipelines for park operations. At Walt Disney World, I oversee analytics for 2,500+ waste and recycling assets across six parks. I previously led a team of 160+ Cast Members.
+I build Power BI dashboards, Python ETL pipelines, and automated reporting that help operations teams make informed decisions about asset performance, resource allocation, and maintenance. At Walt Disney World, my analytics work covers 2,500+ waste and recycling assets across four theme parks and two water parks. My background includes operations leadership and five years in the U.S. Army.
 
 [Portfolio](https://vincefolio.com) · [LinkedIn](https://www.linkedin.com/in/vincevvn/) · [UGOKI Labs](https://nv7777-svg.github.io/ugoki-labs/)
 
@@ -10,19 +10,18 @@ I build Power BI dashboards and Python data pipelines for park operations. At Wa
 
 ## Selected projects
 
-| Project | Focus |
+| Project | Business or technical focus |
 | :-- | :-- |
-| [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) | Retail sales and inventory analytics |
-| [Netflix Content Strategy Studio](https://github.com/NV7777-svg/Netflix) | Business intelligence, SQL, DAX and investment analysis |
-| [OPTIMA](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/optima) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/optima/Demo.html) | Workforce scheduling, labor costs and shift coverage |
-| [FLOW](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/flow) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/flow/Demo.html) | Invoice routing and automation savings scenarios |
-| [MARGIN](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/margin) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/margin/Demo.html) | Customer retention and win-back campaign profitability |
-| [STOCKIQ](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/stockiq) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/stockiq/Demo.html) | Inventory replenishment, fill rates and working capital |
-| [RESOLVE](https://github.com/NV7777-svg/business-transformation-portfolio/tree/main/projects/resolve) · [Live demo](https://nv7777-svg.github.io/business-transformation-portfolio/projects/resolve/Demo.html) | Crew dispatch and route planning with synthetic requests |
-| [Waste Management Daily Ops Recap](https://github.com/NV7777-svg/Waste-Management-Daily-Ops-Recap) · [Live demo](https://nv7777-svg.github.io/Waste-Management-Daily-Ops-Recap/) | Power BI, DAX, and Power Automate daily operations brief with synthetic sample data |
-| [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) · [Live demo](https://nv7777-svg.github.io/ugoki-labs/) | Motion design research and reusable Power BI visual effects |
-| [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) · [Live demo](https://nv7777-svg.github.io/power-bi-motion-lab/) | Interactive timeline, Python application and code generation |
-| [Christmas Bouquet](https://github.com/NV7777-svg/Christmas-Bouquet) · [Live demo](https://nv7777-svg.github.io/Christmas-Bouquet/) | 3D ASCII gift-to-bouquet animation in Python and standalone HTML |
+| [Business Transformation Portfolio](https://github.com/NV7777-svg/business-transformation-portfolio) · [Live demos](https://nv7777-svg.github.io/business-transformation-portfolio/) | Five decision-support studies: invoice automation, shift coverage, retention, inventory and simulated crew dispatch. Historical and synthetic scenarios; modeled outcomes, not realized savings. |
+| [Waste Management Daily Ops Recap](https://github.com/NV7777-svg/Waste-Management-Daily-Ops-Recap) · [Sample brief](https://nv7777-svg.github.io/Waste-Management-Daily-Ops-Recap/) | Scheduled Power BI/DAX analytics, Power Automate and mobile-safe HTML reporting; synthetic sample data. |
+| [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) · [Live preview](https://nv7777-svg.github.io/Alder-Finch/) | Retail demand, product assortment and retention decisions using public UCI retail data. |
+| [Netflix Content Strategy Studio](https://github.com/NV7777-svg/Netflix) · [Live preview](https://nv7777-svg.github.io/Netflix/) | Independent analysis of public engagement data, with SQL, DAX and campaign allocation scenarios. |
+| [Power BI Motion Lab](https://github.com/NV7777-svg/power-bi-motion-lab) · [Live app](https://nv7777-svg.github.io/power-bi-motion-lab/) | Python/Streamlit software, timeline player, pattern library and code generation. |
+| [UGOKI Labs](https://github.com/NV7777-svg/ugoki-labs) · [Live showcase](https://nv7777-svg.github.io/ugoki-labs/) | Motion design research, browser studies, Power BI implementation recipes and templates. |
+
+### Business transformation studies
+
+[FLOW](https://nv7777-svg.github.io/business-transformation-portfolio/projects/flow/Demo.html) · [OPTIMA](https://nv7777-svg.github.io/business-transformation-portfolio/projects/optima/Demo.html) · [MARGIN](https://nv7777-svg.github.io/business-transformation-portfolio/projects/margin/Demo.html) · [STOCKIQ](https://nv7777-svg.github.io/business-transformation-portfolio/projects/stockiq/Demo.html) · [RESOLVE](https://nv7777-svg.github.io/business-transformation-portfolio/projects/resolve/Demo.html)
 
 ---
 
