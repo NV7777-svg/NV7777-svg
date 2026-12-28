@@ -12,6 +12,7 @@ I build Power BI dashboards, Python ETL pipelines, and automated reporting that 
 
 | Project | Business or technical focus |
 | :-- | :-- |
+| [ORACLE Research Terminal](https://github.com/NV7777-svg/oracle-research-terminal) · [Live demo](https://nv7777-svg.github.io/oracle-research-terminal/) | Financial research using SEC data, Python ETL, SQLite, governed local AI planning, evidence-backed peer benchmarks and decision briefs. Public demo is precomputed. |
 | [Business Transformation Portfolio](https://github.com/NV7777-svg/business-transformation-portfolio) · [Live demos](https://nv7777-svg.github.io/business-transformation-portfolio/) | Five decision-support studies: invoice automation, shift coverage, retention, inventory and simulated crew dispatch. Historical and synthetic scenarios; modeled outcomes, not realized savings. |
 | [Waste Management Daily Ops Recap](https://github.com/NV7777-svg/Waste-Management-Daily-Ops-Recap) · [Sample brief](https://nv7777-svg.github.io/Waste-Management-Daily-Ops-Recap/) | Scheduled Power BI/DAX analytics, Power Automate and mobile-safe HTML reporting; synthetic sample data. |
 | [Alder & Finch](https://github.com/NV7777-svg/Alder-Finch) · [Live preview](https://nv7777-svg.github.io/Alder-Finch/) | Retail demand, product assortment and retention decisions using public UCI retail data. |
